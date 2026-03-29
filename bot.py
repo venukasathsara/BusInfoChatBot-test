@@ -7,7 +7,8 @@ from telegram import InlineKeyboardButton, InlineKeyboardMarkup
 from telegram.ext import CallbackQueryHandler
 
 
-TOKEN = "TOKEN"
+import os
+TOKEN = os.getenv("TOKEN")
 
 # ================= DATA =================
 
