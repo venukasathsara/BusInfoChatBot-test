@@ -6,7 +6,7 @@ from telegram import ReplyKeyboardMarkup
 from telegram import InlineKeyboardButton, InlineKeyboardMarkup
 from telegram.ext import CallbackQueryHandler
 
-
+import asyncio
 import os
 TOKEN = os.getenv("TOKEN")
 
